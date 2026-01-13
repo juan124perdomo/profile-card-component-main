@@ -1,0 +1,104 @@
+/*formateo de margin y padcing*/
+*{
+    margin: 0;
+    padding: 0;
+}
+/* body con el fondo y su imagenes de fondo*/
+body{
+    background-color: hsl(185, 75%, 39%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image:
+    url("images/bg-pattern-top.svg"),
+    url("images/bg-pattern-bottom.svg");
+    background-repeat: no-repeat;
+    background-position:
+    top -600px left -700px,
+    bottom -600px right -700px ;
+    font-family: 'Kumbh Sans', sans-serif;
+}
+
+.container{
+    background-color: white;
+    min-width: 300px;
+    border-radius: 1rem;
+}
+.container-img{
+    background-image: url("images/bg-pattern-card.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    max-width: 45rem; 
+    padding: 1rem ;
+    border-radius: 15px 15px 0 0;
+    min-height: 5rem;
+}
+
+.profile{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+
+.profile-img{
+    border-radius: 50%;
+    border: 5px solid white;
+    position: relative;
+    top: -52px;
+    width: 80px;
+}
+
+.name {
+    font-size: 1rem;
+    position: relative;
+    top: -38px; 
+}
+.age{
+    font-weight: 400;
+    color: #3d3c3cd2;
+}
+.london{
+    position: relative;
+    top: -35px;
+    font-weight: 400;
+    color: #6b6a6ad2;
+    font-size: 14px;
+}
+.stats{
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    border-top: 1px solid #96939344;
+    padding: 1rem;
+    
+}
+.stat{
+    color: #171717d2;
+    text-align: center;
+}
+.stat h3{
+    font-size: 1.1rem;
+    
+}
+.stat p{
+    font-size: 12px;
+    color: #5b5a5ad2;
+    letter-spacing: 1px;
+}
+
+@media screen and (min-width: 768px){
+
+    body{
+        background-position:
+    top -500px left -300px,
+    bottom -500px right -300px;
+
+    }
+}
